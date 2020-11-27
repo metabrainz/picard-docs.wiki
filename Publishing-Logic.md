@@ -33,3 +33,5 @@ The logic used is:
     - No: Quit.
 
 This is also available as a [flowchart](Publish_Flowchart.jpg).
+
+![Publishing Logic Flowchart](Publish_Flowchart.jpg)
