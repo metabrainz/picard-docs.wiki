@@ -32,3 +32,4 @@ The logic used is:
     - Yes: Publish as `version number` and quit.
     - No: Quit.
 
+This is also available as a [flowchart](Publish_Flowchart.jpg).
