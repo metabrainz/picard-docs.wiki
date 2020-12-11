@@ -1,8 +1,8 @@
-# Website 404 Redirection [DRAFT]
+# Website 404 Redirection
 
 The standard path format for requesting a documentation page from the website is `https://picard-docs.musicbrainz.org/{version}/{language}/{page}` where:
 
-- `{version}` is the `major.minor` form of the desired version number, starting with a 'v'.  For example, if you are requesting documentation for release version 2.5.1, this will be `2.5`.  If `{version}` is omitted, the latest version will be displayed.
+- `{version}` is the `major.minor` form of the desired version number, starting with a 'v'.  For example, if you are requesting documentation for release version 2.5.1 (part of the 2.5 family of releases), `v2.5` would be entered as the version in the requested URL.  If `{version}` is omitted, the latest version will be displayed.
 - `{language}` is the two-character code for the desired language.  Currently only `en` (English) and `fr` (French) are supported.
 - `{page}` is the name of the HTML file to display including the topic path, such as `about_picard/contributing.html`.
 
