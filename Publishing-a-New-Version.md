@@ -14,4 +14,4 @@ When a new `major.minor` version of Picard is released (including pre-release ve
 
 **Note:** *The system does not currently rely on tags attached to a commit to identify and serve the requested version information.*
 
-**Note:**  *See the wiki page on [Publishing Logic](Publishing-Logic.md) for more details on the automated publishing process.*
+**Note:**  *See the wiki page on [Publishing Logic](Publishing-Logic) for more details on the automated publishing process.*
