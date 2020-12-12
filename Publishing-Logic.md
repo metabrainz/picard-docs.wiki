@@ -8,6 +8,8 @@ Additional alpha, beta or release candidate designations can be included in the 
 
 -----
 
+## Logic Flow Steps
+
 The logic used by the `publish.py` script is:
 
 1. Is this the `master` branch?
@@ -53,6 +55,8 @@ This is also available as a [flowchart](Publish_Flowchart.jpg).
 
 -----
 
+## Example
+
 For example, assume that our starting point is `stable` and `latest` are `2.5`,  `version list` is `['2.3', '2.4', '2.5']`, and the latest published version is `v2.5.1`.
 
 You want to start gathering documentation changes for an upcoming release that has not yet been issued, so you push `v2.6rc1` documentation to a `next_version` branch created from the current `master` branch.  The following will result:
@@ -61,6 +65,8 @@ You want to start gathering documentation changes for an upcoming release that h
 - `version list` will remain as `['2.3', '2.4', '2.5']`
 - `stable` will remain at `2.5` and show as `v2.5.1`
 - `latest` will remain at `2.5` and show as `v2.5.1`
+
+Note that you can alternately use a temporary `2.6rc1` branch (a prerelease branch) instead of the `next_version` branch.  The difference would be that all pushes to this temporary branch would trigger a full build of the documentation in all languages rather than just a build in the default English base language.  See the [Repository Structure](Repository-Structure) wiki page for more information about prerelease branches.
 
 Later on, you issue `v2.6rc1` of the software, and merge the `next_version` branch containing the `v2.6rc1` documentation back into the `master` branch, which results in the following:
 
