@@ -1,4 +1,4 @@
-# Repository Structure (DRAFT)
+# Repository Structure
 
 The Picard Documentation Project repository is partially structured both in terms of branches and directories and files.  If you are submitting changes to the documentation then it is beneficial to understand the existing structure.  In addition, it helps make it easier to locate a particular file when adding or correcting information.
 
@@ -6,7 +6,7 @@ The Picard Documentation Project repository is partially structured both in term
 
 There are three types of branches within the repository:
 
-1. ***Web Server Branch***: This is the `gh-pages` branch, and it hold the files provided when the documentation is accessed at [https://picard-docs.musicbrainz.org/](https://picard-docs.musicbrainz.org/).  The content of this branch is updated automatically by an action script that is executed when changes are made to one of the ***Publication Branches***.  Typically, there will be no need to make changes to this branch manually via pushes or pull requests.
+1. ***Web Server Branch***: This is the `gh-pages` branch, and it holds the files provided when the documentation is accessed at [https://picard-docs.musicbrainz.org/](https://picard-docs.musicbrainz.org/).  The content of this branch is updated automatically by an action script that is executed when changes are made to one of the ***Publication Branches***.  Typically, there will be no need to make changes to this branch manually via pushes or pull requests.
 
 2. ***Publication Branches***: These are the branches that will initiate a publish action when they are updated.  These branches include `master` along with any version number branches named in the form `{major}.{minor}` where `{major}` and `{minor}` are integers containing only digits (e.g.: `2.5` or `3.0`).  A pull request entered against one of these branches will initiate a complete test build of all files from the branch, including all supported languages -- the same process as used for publishing except that the resulting files are not moved to the ***Web Server Branch***.  More information about how information is published can be found in the [Publishing Logic](Publishing-Logic) wiki page.  Once created, ***Publication Branches*** should not be removed.
 
@@ -32,12 +32,12 @@ The root directory of the ***Publication Branches***, ***Prerelease Branches*** 
 
 The `.github` directory contains the action scripts for testing, building and publishing the files for the website, as well as the templates used by GitHub for things like pull requests and issue reports.
 
-The `_locale` directory contains the `gettext` catalog files for translating the site to other languages.  The translation template files are in the `gettext` subdirectory, and the language-specific translation files are in directories named by the two-character language code.  Translation template catalogue files are named with the `.pot` extension, and the individual language translation files are named with the `.po` extension.
+The `_locale` directory contains the `gettext` catalog files for translating the site to other languages.  The translation template (`*.pot`) files produced by `gettext` are not included because they are recreated automatically when a build is initiated.  The language-specific translation files are included and can be found in subdirectories named by the two-character language code.  The individual language translation files are named with the `.po` extension.
 
 The `_static` directory contains the static files such as css and site icon that are used throughout all versions and languages of the documentation provided on the website.
 
 The `_templates` directory contains the templates used by `Sphinx` when building the documentation files.
 
-All remaining directories contain the source files for the documentation, with each directory holding a specific chapter or topic.  Images used for that chapter or topic are stored in an `images` subdirectory of the topic directory.
+All remaining directories contain the source files for the documentation, with each directory holding a specific chapter or topic.  Images used for that chapter or topic are stored in an `images` subdirectory of the topic directory.  Note that images to be used for languages other than the default (English) base language must have the two-character target language code identified just prior to the file extension.  For example, if the English version of an image is named `image1.jpg`, the French version of the image would be `image1.fr.jpg`.  If there is no language-specific image file, then the default (English) image file will be used.  The image would still be specified using the default (English) name in the restructured-text files, and Sphinx would automatically use the French version if available for the French version of the documentation.
 
 The documentation files are developed using restructured-text and are named with the extension `.rst`.  The top-level index files are stored in the root directory for HTML (`index.rst`), PDF (`pdf.rst`) and EPUB (`epub.rst`) output.
