@@ -1,6 +1,8 @@
-# Repository Structure
+<!-- # Repository Structure -->
 
 The Picard Documentation Project repository is partially structured both in terms of branches and directories and files.  If you are submitting changes to the documentation then it is beneficial to understand the existing structure.  In addition, it helps make it easier to locate a particular file when adding or correcting information.
+
+-----
 
 ## Branch Structure
 
@@ -13,6 +15,8 @@ There are three types of branches within the repository:
 3. ***Prerelease Branches***: This includes all other branches whose names begin with a digit but do not meet the `{major}.{minor}` format of the ***Publication Branches*** (e.g.: `2.5.2` or `2.6b1`).  A push to, or a pull request entered against one of these branches will initiate a complete test build of all files from the branch, including all supported languages -- the same process as used for publishing except that the resulting files are not moved to the ***Web Server Branch***.  These ***Prerelease Branches*** can be created as required and removed when no longer needed.  These are typically used to collect documentation changes for a pending release, and would be merged into the `master` branch once that version of Picard has been released.
 
 4. ***Working Branches***: This includes all other branches which do not start with a digit.  These will typically be used for development and staging of changes that will eventually be applied to one of the ***Publication Branches*** or ***Prerelease Branches***.  When one of these ***Working Branches*** is updated, a check of the restructured text (RST) files is performed as well as a basic build of the publication files in the default language (English) only.  These ***Working Branches*** can be created as required and removed when no longer needed, and can have any valid GitHub branch name except for the names reserved for the ***Web Server Branch***, ***Publication Branches*** and ***Prerelease Branches***.
+
+-----
 
 ## Directory and File Structure
 
@@ -41,3 +45,5 @@ The `_templates` directory contains the templates used by `Sphinx` when building
 All remaining directories contain the source files for the documentation, with each directory holding a specific chapter or topic.  Images used for that chapter or topic are stored in an `images` subdirectory of the topic directory.  Note that images to be used for languages other than the default (English) base language must have the two-character target language code identified just prior to the file extension.  For example, if the English version of an image is named `image1.jpg`, the French version of the image would be `image1.fr.jpg`.  If there is no language-specific image file, then the default (English) image file will be used.  The image would still be specified using the default (English) name in the restructured-text files, and Sphinx would automatically use the French version if available for the French version of the documentation.
 
 The documentation files are developed using restructured-text and are named with the extension `.rst`.  The top-level index files are stored in the root directory for HTML (`index.rst`), PDF (`pdf.rst`) and EPUB (`epub.rst`) output.
+
+-----

@@ -1,4 +1,4 @@
-# Publishing Logic
+<!-- # Publishing Logic -->
 
 Updates to the documentation are published automatically when changes are made to the `master` branch or a version branch, which is a branch named with the `{major}.{minor}` level version number without the initial 'v' (e.g.: `2.5` or `3.0`).  Publication from a version branch will only happen if the version `major.minor` has already been published on the `master` branch.  Changes can come from merging a pull request or from a push to the branch.  Note that a version branch only retains the latest documentation for the version, as is also the case for the `major.minor` version paths on the website.  As new changes to the documentation are issued, the previous information is overwritten such that only the most recent changes appear for a particular `major.minor` version.  For example, updating a document from `v2.5` to `v2.5.1` will save the updated information to the `2.5` path on the website.  Versions on the website are only selectable at the `major.minor` level.
 

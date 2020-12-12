@@ -1,4 +1,4 @@
-# Publishing a New Version
+<!-- # Publishing a New Version -->
 
 Versions are available as `major.minor` only and do not include the `micro` component of the version number that is added for maintenance or "patch" versions.  The `micro` portion of the version number is still included in the `conf.py` file, and will be displayed in the document provided.  For example the documentation identified as `2.5` in the version selection list would serve the latest maintenance release such as `v2.5.2`.  As patches are released, if the documentation needs to be changed the main `major.minor` version of the documentation will be updated, and not create new documents for each maintenance release.  In general, this will happen automatically simply by pushing the changes to the `master` branch.
 
@@ -10,10 +10,14 @@ When a new `major.minor` version of Picard is released (including pre-release ve
 
 3. When publishing a maintenance or "patch" version of the current `major.minor` version, such as `v2.5.1`, the `version` variable in the `conf.py` file would be updated -- in this case to `'v2.5.1'`.  When the changes are pushed to the `master` branch, the latest (default) information would be updated automatically as well as the information in the `v2.5` path on the website.  The version number displayed will be that of the maintenance version, in our example `v2.5.1`; however, only the `major.minor` version will be shown in the selection list.  The documentation from a previous version of that `major.minor` will be overwritten by the latest `major.minor[.micro]` documentation, meaning that once the `v2.5.2` documentation has been published you would not be able to go back and look at the documentation for the `v2.5.1` version.  The `v2.5` path on the website would only serve the latest version of the documentation for that family of versions (i.e.: `v2.5.2`).
 
-## NOTES
+-----
+
+## Notes
 
 The system currently relies on subsequent changes to the `master` branch to have the same or higher version number.  Submitting changes with an earlier version number will update the appropriate release branch, but will also place the lower version number in the latest (default) information.
 
 The system does not currently rely on tags attached to a commit to identify and serve the requested version information.  Although tags are not required, it may be useful to tag the `master` branch with `v{major}.{minor}` (e.g.: `v2.6`) at the point where a new `major.minor` version of the documentation is created.
 
 Please see the [Repository Structure](Repository-Structure) and [Publishing Logic](Publishing-Logic) wiki pages for more details on the repository structure and automated publishing process.
+
+-----

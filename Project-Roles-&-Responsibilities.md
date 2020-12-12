@@ -1,4 +1,4 @@
-# Project Roles & Responsibilities
+<!-- # Project Roles & Responsibilities -->
 
 ## Editor
 
@@ -19,3 +19,5 @@ Translators are responsible for translating the documentation from the base lang
 ## Content Contributor
 
 Content contributors are responsible for providing changes (additions, corrections and deletions) to the documentation.  Contributions are submitted via pull requests, and are applied to the documentation’s base language of English.  Content contributors are also responsible for working with reviewers to ensure a quality product by responding to comments and requests related to their pull requests.
+
+-----

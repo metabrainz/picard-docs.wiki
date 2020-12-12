@@ -1,4 +1,4 @@
-# Website 404 Redirection
+<!-- # Website 404 Redirection -->
 
 The standard path format for requesting a documentation page from the website is `https://picard-docs.musicbrainz.org/{version}/{language}/{page}` where:
 
@@ -7,6 +7,10 @@ The standard path format for requesting a documentation page from the website is
 - `{page}` is the name of the HTML file to display including the topic path, such as `about_picard/contributing.html`.
 
 If the requested file is not found on the server, a file not found (404) condition will be triggered resulting in the display of an appropriate message.  Additional redirection logic has been built into the 404 processing to try to identify and display the requested page before displaying the file not found message.  This allows the site to support requests based on the ReadTheDocs format of `/{language}/{version}/{page}` where the `{version}` does not include the 'v' or can also be either `latest` or `stable`.  The redirection logic will also try to accommodate some missing information by using default values, or information placed in the wrong order.
+
+-----
+
+## Examples
 
 Some redirection examples include:
 
@@ -23,3 +27,4 @@ Some redirection examples include:
 | /fr/2.5.2/config/configuration.html | /v2.5/fr/config/configuration.html | Reformat ReadTheDocs-style request and displays the `major.minor` version |
 | /en/2.5/fr/config/configuration.html | /v2.5/fr/config/configuration.html | Reformat improper ReadTheDocs-style request and use the latest language specified before the page information |
 
+-----

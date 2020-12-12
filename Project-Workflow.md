@@ -1,4 +1,4 @@
-# Project Workflow
+<!-- # Project Workflow -->
 
 The typical (simplified) steps for making a change to the documentation is:
 
@@ -47,6 +47,8 @@ Once the translations are complete and merged into the appropriate `translation_
 
 -----
 
-## NOTES
+## Notes
 
 Pushing / merging to the `master` branch will automatically trigger building the updated documentation files and update the `gh-pages` branch from which the files are served.  This ensures that the latest approved changes are published promptly, although it also means that translations may lag behind the English base language version.  Please see the [Publishing Logic](Publishing-Logic) and [Publishing a New Version](Publishing-a-New-Version) wiki pages for more information.
+
+-----
