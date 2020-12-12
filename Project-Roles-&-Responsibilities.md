@@ -1,8 +1,8 @@
-# Roles & Responsibilities (DRAFT)
+# Roles & Responsibilities
 
 ## Editor
 
-The editor is responsible for the overall content, structure, organization and presentation of the documentation.  The editor is also responsible for preparing updated translation template .pot files for use by the translators, and for publishing the documentation.  The editor provides reviews of proposed changes, and approval with respect to those identified responsibilities.
+The editor is responsible for the overall content, structure, organization and presentation of the documentation.  The editor is also responsible for preparing updated translation template `*.pot` files for use by the translators, and for publishing the documentation.  The editor provides reviews of proposed changes, and approval with respect to those identified responsibilities.
 
 ## Reviewers
 
@@ -10,7 +10,7 @@ Reviewers are responsible for helping to ensure the quality of the documentation
 
 ## Translation Lead
 
-The translation lead is responsible for the translation of the documentation from the base language of English into another language.  There is a translation lead identified for each supported language.  One person can serve as the translation lead for more than one language provided they are fluent in each of the languages they are leading.  The translation lead manages the overall translation process for their language, including reviewing and approving the translations provided in the .po files.
+The translation lead is responsible for the translation of the documentation from the base language of English into another language.  There is a translation lead identified for each supported language.  One person can serve as the translation lead for more than one language provided they are fluent in each of the languages they are leading.  The translation lead manages the overall translation process for their language, including reviewing and approving the translations provided in the `*.po` files.
 
 ## Translator
 
