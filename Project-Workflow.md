@@ -45,6 +45,8 @@ Source branch: `translation_xx` (where `xx` is the language code)
 
 Once the translations are complete and merged into the appropriate `translation_xx` branch, the translation lead will initiate a pull request to publish the updated documentation for their language. The pull request will be reviewed by the editor to ensure proper restructured text encoding. Once approved by the editor, the pull request will be merged and published.
 
-### NOTES
+-----
+
+## NOTES
 
 Pushing / merging to the `master` branch will automatically trigger building the updated documentation files and update the `gh-pages` branch from which the files are served.  This ensures that the latest approved changes are published promptly, although it also means that translations may lag behind the English base language version.  Please see the [Publishing Logic](Publishing-Logic) and [Publishing a New Version](Publishing-a-New-Version) wiki pages for more information.
