@@ -8,16 +8,22 @@ This documentation project is open source and provided under CC0 1.0. To view a 
 
 The project currently produces the on-line documentation in [ReadTheDocs](https://readthedocs.org) format theme using [Sphinx](https://www.sphinx-doc.org/). Stand-alone PDF and ePub documents are also being produced.  The latest build of the documentation produced by this initiative can be viewed on the [web page](https://picard-docs.musicbrainz.org/index.html).
 
-## Contributing to the Documentation
+## Information in the Wiki Pages
 
-This documentation project only exists because of the volunteer effort that goes into its development.
+We have tried to include additional information about the project in the wiki pages listed to the right.  These include:
 
-Further high quality contributions are welcomed from all Picard users wanting to be part of the open source community that creates and maintains this valuable music tool. Based on your experience of using Picard, any help you can give to improve this documentation further will be most appreciated.  Even if you cannot improve the existing help documentation content, any help that you can provide to create or maintain translations into other languages would be of great benefit.
+* **[Contributing to the Project](Contributing-to-the-Project)**<br />This page provides some information regarding the opportunities for contributing to the Picard Documentation project, as well as the steps that can be used to provide your contributions.
 
-If you notice an error in the documentation or have additional or updated material to contribute, please raise an issue in the [issue tracker](https://github.com/rdswift/picard-docs/issues). [Pull Requests](https://github.com/rdswift/picard-docs/pulls) to address outstanding issues are also appreciated.  Please see [CONTRIBUTING.md](https://github.com/rdswift/picard-docs/blob/master/.github/CONTRIBUTING.md) for more information and additional ways to contribute.
+* **[Project Roles & Responsibilities](Project-Roles-&-Responsibilities)**<br />This page provides an overview of the roles that contributors play within the Picard Documentation project along with a brief description of the responsibilities and expectations of each of the roles.
 
-Thanks.
+* **[Project Workflow](Project-Workflow)**<br />This page provides a (simplified) description of the workflow to implement a change to the documentation.
 
-Bob Swift (rdswift)<br />Editor
+* **[Publishing a New Version](Publishing-a-New-Version)**<br />This page provides a description of the process to follow when a new version of the documentation is to be published in support of a new release of MusicBrainz Picard.
+
+* **[Publishing Logic](Publishing-Logic)**<br />This page builds on the previous ***Publishing a New Version*** page, and provides a detailed description of the automated publishing process that has been developed for this documentation project.  This includes an example scenario with step-by-step actions.
+
+* **[Repository Structure](Repository-Structure)**<br />This page provides a detailed description of the branch and directory structure used for this Picard Documentation project repository.  This will be of interest to anyone planning to contribute to the project.
+
+* **[Website 404 Redirection](Website-404-Redirection)**<br />This page describes in detail the processing performed in an attempt to automatically locate and display the requested documentation page before returning a ***404 File Not Found*** message.
 
 -----
