@@ -163,8 +163,9 @@ There has been a request ([Issue #40](https://github.com/rdswift/picard-docs/iss
 1. **Picard just stopped working** \[troubleshooting/stopped_working.rst]
 1. **macOS shows the app is damaged** \[troubleshooting/macos_startup_error.rst]
 
-### Part 7 - Developing Plugins for Picard
+### Part 7 - Plugin Development
 
+1. **So you have a great idea for a plugin** \[**NEW**]
 1. **When plugins are called** \[extending/processing.rst]
     1. **Startup** \[extending/processing.rst]
     1. **Loading a Release** \[extending/processing.rst]
@@ -180,14 +181,22 @@ There has been a request ([Issue #40](https://github.com/rdswift/picard-docs/iss
     1. **File Formats** \[appendices/plugins_api.rst]
     1. **Tagger Script Functions** \[appendices/plugins_api.rst]
     1. **Context Menu Actions** \[appendices/plugins_api.rst]
-1. **Accessing Album/Track Metadata** \[**NEW**]
-1. **Getting additional data from MusicBrainz** \[**NEW**]
-1. **Getting additional data from other web sites** \[**NEW**]
-1. **Caching additional data** \[**NEW**]
-1. **Calling external programs** \[**NEW**]
-1. **Running tasks in the background** \[**NEW**]
-1. **Handling Genres** \[**NEW**]
-1. **Handling album art** \[**NEW**]
+1. **Common Plugin functions** \[**NEW**]
+    1. **Accessing Album/Track Metadata** \[**NEW**]
+    1. **Getting additional data from MusicBrainz** \[**NEW**]
+    1. **Getting additional data from other web sites** \[**NEW**]
+    1. **Caching additional data** \[**NEW**]
+    1. **Calling external programs** \[**NEW**]
+    1. **Running tasks in the background** \[**NEW**]
+    1. **Handling Genres** \[**NEW**]
+    1. **Handling album art** \[**NEW**]
+1. **The plugin development To-Do list** \[**NEW**]
+
+### Part 7 - Picard Development
+
+1. **You too can improve Picard** \[**NEW**]
+1. **The Picard development To-Do list** \[**NEW**]
+1. **MusicBrainz development and other projects** \[**NEW**]
 
 ### Part 8 - Index
 
