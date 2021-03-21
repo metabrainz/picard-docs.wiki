@@ -70,8 +70,9 @@ There has been a request ([Issue #40](https://github.com/rdswift/picard-docs/iss
 ### Part 3 - Tag your music your way
 
 1. **Introduction to metadata** \[**NEW**]
+    1. **What's the point of tagging music files with metadata** \[**NEW**]
     1. **Albums / Releases** \[**NEW**]
-    1. **Recordings** \[**NEW**]
+    1. **Tracks / Recordings** \[**NEW**]
     1. **Works** \[**NEW**]
     1. **International character sets** \[**NEW**]
     1. **Album art** \[**NEW**]
