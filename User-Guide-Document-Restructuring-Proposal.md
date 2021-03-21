@@ -55,8 +55,17 @@ There has been a request ([Issue #40](https://github.com/rdswift/picard-docs/iss
     1. **Loading an Album manually** \[**NEW**]
     1. **Loading the MusicBrainz webpages** \[**NEW**]
     1. **Searching** \[**NEW**]
-    1. **What if you think MusicBrainz has wrong / missing information** \[**NEW**]
 1. **Saving your metadata** \[**NEW**]
+    1. **Default file naming** \[**NEW**]
+    1. **Default music library structure** \[**NEW**]
+    1. **Default metadata** \[**NEW**]
+1. **Changing the downloaded metadata** \[**NEW**]
+    1. **What if you think MusicBrainz has wrong / missing information** \[**NEW**]
+    1. **Getting even more metadata from MusicBrainz** \[**NEW**]
+    1. **Manually editing metadata** \[**NEW**]
+    1. **Scripting changes to metadata** \[**NEW**]
+    1. **Deleting metadata** \[**NEW**]
+    1. **Preserving existing metadata** \[**NEW**]
 
 ### Part 3 - Tag your music your way
 
