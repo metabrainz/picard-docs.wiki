@@ -22,7 +22,7 @@ There has been a request ([Issue #40](https://github.com/rdswift/picard-docs/iss
     1. **Plugins** \[**NEW**]
     1. **Picard translations** \[**NEW**]
     1. **Picard improvements** \[**NEW**]
-1. **Acknowledgements** \[about_picard/acknowledgements.rst]
+1. **User Guide Acknowledgements** \[about_picard/acknowledgements.rst]
     1. **Editor** \[about_picard/acknowledgements.rst]
     1. **Translation Teams** \[about_picard/acknowledgements.rst]
     1. **Contributors** \[about_picard/acknowledgements.rst]
