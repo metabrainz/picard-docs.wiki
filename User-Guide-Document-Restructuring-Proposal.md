@@ -10,7 +10,7 @@ There has been a request ([Issue #40](https://github.com/rdswift/picard-docs/iss
     1. **Picard can...** \[about_picard/introduction.rst]
     1. **Picard cannot...** \[about_picard/introduction.rst]
     1. **Limitations** \[about_picard/introduction.rst]
-1. **Contributing to the Project** \[about_picard/contributing.rst]
+1. **How you can Contribute to the Project** \[about_picard/contributing.rst]
 1. **Acknowledgements** \[about_picard/acknowledgements.rst]
     1. **Editor** \[about_picard/acknowledgements.rst]
     1. **Translation Teams** \[about_picard/acknowledgements.rst]
