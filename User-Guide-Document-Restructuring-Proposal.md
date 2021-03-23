@@ -211,12 +211,12 @@ There has been a request ([Issue #40](https://github.com/rdswift/picard-docs/iss
     1. **Handling album art** \[**NEW**]
 1. **The plugin development To-Do list** \[**NEW**]
 
-### Part 7 - Picard Development
+### Part 8 - Picard Development
 
 1. **You too can improve Picard** \[**NEW**]
 1. **The Picard development To-Do list** \[**NEW**]
 1. **MusicBrainz development and other projects** \[**NEW**]
 
-### Part 8 - Index
+### Part 9 - Index
 
 1. **Index** \[**Auto Generated**]
