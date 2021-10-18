@@ -1,4 +1,4 @@
-There has been a request ([Issue #40](https://github.com/rdswift/picard-docs/issues/40)) to restructure the Picard User Guide document.  This wiki page is intended to provide an outline for the restructured document in a format that others can edit (with the edits tracked) in order to try to achieve some consensus before beginning the actual restructuring work.  When modifying this outline, please indicate the file name of any existing content, or **NEW** if the content needs to be developed.
+There has been a request ([Issue #40](https://github.com/metabrainz/picard-docs/issues/40)) to restructure the Picard User Guide document.  This wiki page is intended to provide an outline for the restructured document in a format that others can edit (with the edits tracked) in order to try to achieve some consensus before beginning the actual restructuring work.  When modifying this outline, please indicate the file name of any existing content, or **NEW** if the content needs to be developed.
 
 -----
 
