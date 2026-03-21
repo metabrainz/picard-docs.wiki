@@ -6,7 +6,7 @@ This project is intended to augment the documentation originally appearing on th
 
 This documentation project is open source and provided under CC0 1.0. To view a copy of this license, visit [https://creativecommons.org/publicdomain/zero/1.0](https://creativecommons.org/publicdomain/zero/1.0).
 
-The project currently produces the on-line documentation in [ReadTheDocs](https://readthedocs.org) format theme using [Sphinx](https://www.sphinx-doc.org/). Stand-alone PDF and ePub documents are also being produced.  The latest build of the documentation produced by this initiative can be viewed on the [web page](https://picard-docs.musicbrainz.org/index.html).
+The project currently produces the on-line documentation in [ReadTheDocs](https://readthedocs.org) format theme using [Sphinx](https://www.sphinx-doc.org/). Stand-alone PDF documents are also being produced. The latest build of the documentation produced by this initiative can be viewed on the [web page](https://picard-docs.musicbrainz.org).
 
 ## Information in the Wiki Pages
 
@@ -20,9 +20,7 @@ We have tried to include additional information about the project in the wiki pa
 
 * **[Publishing a New Version](Publishing-a-New-Version)**<br />This page provides a description of the process to follow when a new version of the documentation is to be published in support of a new release of MusicBrainz Picard.
 
-* **[Publishing Logic](Publishing-Logic)**<br />This page builds on the previous ***Publishing a New Version*** page, and provides a detailed description of the automated publishing process that has been developed for this documentation project.  This includes an example scenario with step-by-step actions.
-
-* **[Repository Structure](Repository-Structure)**<br />This page provides a detailed description of the branch and directory structure used for this Picard Documentation project repository.  This will be of interest to anyone planning to contribute to the project.
+* **[Repository Structure](Repository-Structure)**<br />This page provides a detailed description of the branch and directory structure used for this Picard Documentation project repository. This will be of interest to anyone planning to contribute to the project.
 
 * **[Website 404 Redirection](Website-404-Redirection)**<br />This page describes in detail the processing performed in an attempt to automatically locate and display the requested documentation page before returning a ***404 File Not Found*** message.
 
